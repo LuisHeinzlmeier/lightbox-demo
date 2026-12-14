@@ -3,9 +3,9 @@
 Three public Xenium skin sections, prepared for [Lightbox](https://github.com/Spatial-Innovation-Team/lightbox), so
 anyone can try it without their own data.
 
-**Open the demo:** https://spatial-innovation-team.github.io/lightbox/?samplesheet=https://spatial-innovation-team.github.io/lightbox-demo/samplesheet.csv
+**Open the demo** (once the Lightbox website is live): https://spatial-innovation-team.github.io/lightbox/?samplesheet=https://luisheinzlmeier.github.io/lightbox-demo/samplesheet.csv
 
-Any Lightbox page opens it with `?samplesheet=https://spatial-innovation-team.github.io/lightbox-demo/samplesheet.csv`.
+Any Lightbox page opens it with `?samplesheet=https://luisheinzlmeier.github.io/lightbox-demo/samplesheet.csv`.
 
 ## What is here
 
