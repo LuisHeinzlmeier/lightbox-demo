@@ -1,0 +1,8 @@
+The files in this repository are derived from "Non-diabetic vs. diabetic human spatial data set" by Zhang, He
+(Zenodo, https://doi.org/10.5281/zenodo.17508360), licensed under the Creative Commons Attribution 4.0 International
+licence (CC-BY-4.0).
+
+The derived files (re-segmentations, QC metrics and precomputed viewer data) are licensed under the same licence:
+Creative Commons Attribution 4.0 International (CC-BY-4.0).
+https://creativecommons.org/licenses/by/4.0/
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode

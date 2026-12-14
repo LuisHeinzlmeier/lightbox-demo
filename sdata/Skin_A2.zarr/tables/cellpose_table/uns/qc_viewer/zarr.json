@@ -1,0 +1,168 @@
+{
+  "attributes": {
+    "encoding-type": "dict",
+    "encoding-version": "0.1.0",
+    "summary": {
+      "version": 1,
+      "n_buckets": 1000,
+      "missing": 65535,
+      "n_cells": 76625,
+      "grid": {
+        "size": 1024,
+        "extent": [
+          -38.59715001723271,
+          -1241.3148660098796,
+          23254.65736658433,
+          22051.93965059168
+        ]
+      },
+      "image": "morphology_focus",
+      "um_per_px": 0.2125,
+      "preview": {
+        "path": "images/viewer_preview/0",
+        "size": 128,
+        "extent": [
+          -38.59715001723271,
+          -1241.3148660098796,
+          23254.65736658433,
+          22051.93965059168
+        ]
+      },
+      "metrics": {
+        "transcript_counts": {
+          "scale": "log1p",
+          "min": 0.0,
+          "max": 3652.0,
+          "n_missing": 0
+        },
+        "control_probe_counts": {
+          "scale": "log1p",
+          "min": 0.0,
+          "max": 4.0,
+          "n_missing": 0
+        },
+        "control_codeword_counts": {
+          "scale": "log1p",
+          "min": 0.0,
+          "max": 3.0,
+          "n_missing": 0
+        },
+        "total_counts": {
+          "scale": "log1p",
+          "min": 0.0,
+          "max": 3652.0,
+          "n_missing": 0
+        },
+        "cell_area": {
+          "scale": "log1p",
+          "min": 0.677343774586916,
+          "max": 2536.0,
+          "n_missing": 0
+        },
+        "nucleus_area": {
+          "scale": "log1p",
+          "min": 0.9031250327825546,
+          "max": 695.722369004041,
+          "n_missing": 8301
+        },
+        "nucleus_count": {
+          "scale": "log1p",
+          "min": 0.0,
+          "max": 11.0,
+          "n_missing": 0
+        },
+        "spoqc_hqpr_mean": {
+          "scale": "linear",
+          "min": 0.014901244,
+          "max": 0.9758787,
+          "n_missing": 0
+        },
+        "spoqc_hqpr_median": {
+          "scale": "linear",
+          "min": 0.007,
+          "max": 0.98,
+          "n_missing": 0
+        },
+        "spoqc_n_pixels": {
+          "scale": "log1p",
+          "min": 0.0,
+          "max": 56168.0,
+          "n_missing": 0
+        },
+        "spoqc_hqtr_mean": {
+          "scale": "linear",
+          "min": 0.0,
+          "max": 0.8844510912895203,
+          "n_missing": 0
+        },
+        "spoqc_hqtr_median": {
+          "scale": "linear",
+          "min": 0.0,
+          "max": 0.9010000228881836,
+          "n_missing": 0
+        },
+        "spoqc_hqcr_mean": {
+          "scale": "linear",
+          "min": 0.0,
+          "max": 1.0,
+          "n_missing": 0
+        },
+        "spoqc_hqcr_median": {
+          "scale": "linear",
+          "min": 0.0,
+          "max": 1.0,
+          "n_missing": 0
+        },
+        "spoqc_mean_hqcr_hqtr_hqpr": {
+          "scale": "linear",
+          "min": 0.01391798191,
+          "max": 0.8932796566666666,
+          "n_missing": 0
+        }
+      },
+      "table": "cellpose_table",
+      "region": "cellpose_boundaries",
+      "segmentation": {
+        "description": "Cellpose-SAM on DAPI, default settings (nf-core/spatialaxe) + xeniumranger import-segmentation; per-cell SpoQC from a SpoQC run on this segmentation",
+        "name": "cellpose",
+        "synthetic": false
+      },
+      "layers": {
+        "viewer_preview": {
+          "path": "images/viewer_preview/0",
+          "size": 128,
+          "channels": [
+            "dapi"
+          ],
+          "source": "images/morphology_focus channel 0 (level 4)",
+          "values": "DAPI mean, contrast 0.5-99.5 %, 0-255"
+        },
+        "viewer_spoqc_maps": {
+          "path": "images/viewer_spoqc_maps/0",
+          "size": 128,
+          "channels": [
+            "hqpr",
+            "hqtr",
+            "hqcr"
+          ],
+          "source": "images/spoqc_maps (level 4)",
+          "values": "mean probability x 254 (0-254), 255 = no data"
+        },
+        "viewer_spoqc_masks": {
+          "path": "images/viewer_spoqc_masks/0",
+          "size": 128,
+          "channels": [
+            "spoqc_mask",
+            "spoqc_mask_hqcr",
+            "spoqc_mask_hqpr_dapi",
+            "spoqc_mask_hqtr"
+          ],
+          "source": "labels/spoqc_mask, labels/spoqc_mask_hqcr, labels/spoqc_mask_hqpr_dapi, labels/spoqc_mask_hqtr",
+          "values": "share of mask pixels (value > 0) x 254 (0-254), 255 = no data"
+        }
+      }
+    }
+  },
+  "zarr_format": 3,
+  "node_type": "group"
+}

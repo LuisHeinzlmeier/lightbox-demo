@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "These demo files are derived from the dataset below. Please cite it."
+title: "Lightbox demo data (derived from: Non-diabetic vs. diabetic human spatial data set)"
+type: dataset
+license: CC-BY-4.0
+authors:
+  - name: "Spatial Innovation Team"
+references:
+  - type: dataset
+    title: "Non-diabetic vs. diabetic human spatial data set"
+    authors:
+      - family-names: Zhang
+        given-names: He
+    year: 2025
+    publisher:
+      name: Zenodo
+    doi: 10.5281/zenodo.17508360
+    url: "https://doi.org/10.5281/zenodo.17508360"
+    license: CC-BY-4.0
+preferred-citation:
+  type: dataset
+  title: "Non-diabetic vs. diabetic human spatial data set"
+  authors:
+    - family-names: Zhang
+      given-names: He
+  year: 2025
+  publisher:
+    name: Zenodo
+  doi: 10.5281/zenodo.17508360
+  url: "https://doi.org/10.5281/zenodo.17508360"
+  license: CC-BY-4.0
