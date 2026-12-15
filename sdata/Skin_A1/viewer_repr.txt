@@ -1,0 +1,21 @@
+SpatialData object, with associated Zarr store: Skin_A1.zarr
+├── Images
+│     ├── 'morphology_focus': DataTree[cyx] (1, 44374, 16969), (1, 22187, 8484), (1, 11093, 4242), (1, 5546, 2121), (1, 2773, 1060)
+│     └── 'spoqc_maps': DataTree[cyx] (3, 44374, 16969), (3, 22187, 8484), (3, 11093, 4242), (3, 5546, 2121), (3, 2773, 1060)
+├── Labels
+│     ├── 'cell_labels': DataTree[yx] (44374, 16969), (22187, 8484), (11093, 4242), (5546, 2121), (2773, 1060)
+│     ├── 'nucleus_labels': DataTree[yx] (44374, 16969), (22187, 8484), (11093, 4242), (5546, 2121), (2773, 1060)
+│     ├── 'spoqc_mask': DataTree[yx] (44374, 16969), (22187, 8484), (11093, 4242), (5546, 2121), (2773, 1060)
+│     ├── 'spoqc_mask_hqcr': DataTree[yx] (44374, 16969), (22187, 8484), (11093, 4242), (5546, 2121), (2773, 1060)
+│     ├── 'spoqc_mask_hqpr_dapi': DataTree[yx] (44374, 16969), (22187, 8484), (11093, 4242), (5546, 2121), (2773, 1060)
+│     └── 'spoqc_mask_hqtr': DataTree[yx] (44374, 16969), (22187, 8484), (11093, 4242), (5546, 2121), (2773, 1060)
+├── Points
+│     └── 'transcripts': DataFrame with shape: (<Delayed>, 11) (3D points)
+├── Shapes
+│     ├── 'cell_boundaries_vendor': GeoDataFrame shape: (42696, 1) (2D shapes)
+│     └── 'nucleus_boundaries': GeoDataFrame shape: (42696, 1) (2D shapes)
+└── Tables
+      └── 'table_vendor': AnnData (42696, 480)
+with coordinate systems:
+    ▸ 'global', with elements:
+        morphology_focus (Images), spoqc_maps (Images), cell_labels (Labels), nucleus_labels (Labels), spoqc_mask (Labels), spoqc_mask_hqcr (Labels), spoqc_mask_hqpr_dapi (Labels), spoqc_mask_hqtr (Labels), transcripts (Points), cell_boundaries_vendor (Shapes), nucleus_boundaries (Shapes)

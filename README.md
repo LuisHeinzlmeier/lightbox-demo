@@ -19,6 +19,8 @@ Any Lightbox page opens it with `?samplesheet=https://luisheinzlmeier.github.io/
 - `sdata/<section>/`: only the parts of each SpatialData that Lightbox reads, written by Lightbox's
   `scripts/export_viewer_data.py`: the 128x128 viewer images and the per-cell tables (QC metrics, gene counts,
   precomputed buckets). Images, labels, transcripts and cell shapes are left out. About 66 MB in all (4,000 files).
+- `sdata/<section>/viewer_repr.txt`: `print(sdata)` of the section's full SpatialData (with the RFC 6 names; the
+  Zarr store as its folder name only), shown in Lightbox's (i) panel. It lists the elements left out here too.
 
 How they were made:
 
