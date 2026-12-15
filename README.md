@@ -9,23 +9,27 @@ Any Lightbox page opens it with `?samplesheet=https://luisheinzlmeier.github.io/
 
 ## What is here
 
-| Section | Segmentations | Cells (xenium / proseg / cellpose) |
+| Section | Segmentations | Cells (vendor / proseg / cellpose) |
 |---|---|---|
-| Skin_A1 | xenium | 42,696 / – / – |
-| Skin_A2 | xenium, proseg, cellpose | 60,634 / 59,889 / 76,625 |
-| Skin_C1 | xenium, proseg, cellpose | 20,686 / 20,509 / 95,746 |
+| Skin_A1 | vendor | 42,696 / – / – |
+| Skin_A2 | vendor, proseg, cellpose | 60,634 / 59,889 / 76,625 |
+| Skin_C1 | vendor, proseg, cellpose | 20,686 / 20,509 / 95,746 |
 
 - `samplesheet.csv`: one row per section (`id`, `path` relative to the CSV, metadata columns).
-- `sdata/<section>.zarr/`: only the parts of each SpatialData that Lightbox reads, written by Lightbox's
+- `sdata/<section>/`: only the parts of each SpatialData that Lightbox reads, written by Lightbox's
   `scripts/export_viewer_data.py`: the 128x128 viewer images and the per-cell tables (QC metrics, gene counts,
   precomputed buckets). Images, labels, transcripts and cell shapes are left out. About 66 MB in all (4,000 files).
 
 How they were made:
 
-- **xenium:** the cell segmentation of the original Xenium output.
+Names follow [RFC 6](https://github.com/LuisHeinzlmeier/spatialdata-spec/blob/main/rfcs/0006-segmentation-qc.md)
+(multiple segmentations in one SpatialData): per segmentation `<method>`, the table `table_<method>` annotates the
+shapes `cell_boundaries_<method>` (`region_key` "region", `instance_key` "cell_id", cell IDs as strings).
+
+- **vendor:** the cell segmentation of the original Xenium output.
 - **proseg:** [proseg](https://github.com/dcjones/proseg) on the transcripts, imported with `xeniumranger import-segmentation`.
 - **cellpose:** Cellpose-SAM with default settings on the DAPI image (nuclei only, not expanded), imported the same way.
-  It over-segments these sections on purpose: it shows how Lightbox reveals a weak segmentation.
+  It over-segments these sections. It is kept as it is, because it shows how Lightbox reveals a weak segmentation.
 - Per-cell QC metrics from SpoQC, run separately on each segmentation; then
   Lightbox's `scripts/precompute_viewer.py` over all three sections together.
 
